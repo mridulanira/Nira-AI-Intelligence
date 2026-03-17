@@ -1,0 +1,32 @@
+[
+  {
+    "ticket_id": "TICKET-20260317-165623",
+    "member_name": "Test User",
+    "issue_description": "Frustration with service testing",
+    "status": "open",
+    "priority": "normal",
+    "created_at": "2026-03-17T16:56:23.989491",
+    "assigned_to": null,
+    "resolution": null
+  },
+  {
+    "ticket_id": "TICKET-20260317-165957",
+    "member_name": "John Smith",
+    "issue_description": "Member John Smith asks: I am very frustrated with the service and want to speak to a representative",
+    "status": "open",
+    "priority": "normal",
+    "created_at": "2026-03-17T16:59:57.536865",
+    "assigned_to": null,
+    "resolution": null
+  },
+  {
+    "ticket_id": "TICKET-20260317-170138",
+    "member_name": "Sarah Johnson",
+    "issue_description": "Member Sarah Johnson asks: My name is <PERSON> and I am upset with the billing process. I need to talk to customer service!",
+    "status": "open",
+    "priority": "normal",
+    "created_at": "2026-03-17T17:01:38.753014",
+    "assigned_to": null,
+    "resolution": null
+  }
+]
